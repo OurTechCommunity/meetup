@@ -203,16 +203,18 @@ table {
 }
 
 th {
-	border-bottom: 1px solid #fafafa;
 	padding: 0.5em;
+	border-bottom: 1px solid #fafafa;
 }
 
 td {
-	padding: 1em;
+	padding: 2em;
+	border-top: 1px solid #606060;
 }
 
 tbody tr:first-child td {
 	padding-top: 2em;
+	border-top: unset;
 }
 
 tr td:first-child {
